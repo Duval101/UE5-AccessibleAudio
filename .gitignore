@@ -1,0 +1,64 @@
+﻿# Unreal Engine 5 .gitignore
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Unreal Engine files
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.xcworkspace
+*.xcodeproj
+
+# Compiled files
+*.obj
+*.pch
+*.pdb
+*.iobj
+*.ipdb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Plugin binaries
+UnrealProject/Plugins/*/Binaries/
+UnrealProject/Plugins/*/Intermediate/
+
+# Content that should be tracked via LFS
+# (These are commented out since LFS handles them)
+# *.uasset
+# *.umap
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
